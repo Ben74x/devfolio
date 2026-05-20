@@ -69,7 +69,7 @@ module.exports = {
       {
         name: 'Languages',
         description:
-          'Scala, Java, Python, SQL',
+          'Scala, Java, Python',
       },
       {
         name: 'Distributed Systems & Infrastructure',
