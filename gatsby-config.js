@@ -7,13 +7,13 @@ module.exports = {
     // Main Site Title
     title: `Benjamin Dwumah | Software Engineer`,
     // Description that goes under your name in main bio
-    description: `Software Engineer — Distributed Systems & Real-Time Data`,
+    description: `Senior Software Engineer | Algorithmic Trading & Market Making`,
     // Optional: Github account URL
     github: `https://github.com/Ben74x`,
     // Optional: LinkedIn account URL
     linkedin: `https://www.linkedin.com/in/benjamin-dwumah74`,
     // Content of the About Me section
-    about: `I'm a Software Engineer passionate about building high-performance distributed systems and low-latency backend infrastructure. I specialise in real-time data pipelines, streaming architectures, and cloud platforms using Scala, Java, Python, Kafka, gRPC, AWS, and PostgreSQL. My experience spans live market data and sports trading-style systems, cloud automation, and large-scale data ingestion — solving complex engineering problems in regulated, high-throughput environments. I'm especially drawn to the intersection of data infrastructure and meaningful product impact. I share projects and insights on GitHub and my blog, where I write about cloud computing, AI, and backend architecture. Feel free to connect with me on LinkedIn.`,
+    about: `I'm a Software Engineer specialising in high-performance, low-latency systems for algorithmic trading and market making. My work focuses on building scalable trading infrastructure, real-time pricing systems and reliable execution platforms. With a strong background in distributed systems, event-driven architectures and real-time data processing, I'm passionate about solving complex engineering problems where performance, precision and reliability are critical. My interests span quantitative trading, artificial intelligence, financial technology and high-performance computing. I share personal projects and technical insights on GitHub and my blog, where I explore software engineering, emerging technologies and trading systems. Feel free to connect with me on LinkedIn.`,
     // Optional: List your projects, they must have `name` and `description`. `link` is optional.
     projects: [
       {
@@ -45,7 +45,12 @@ module.exports = {
     experience: [
       {
         name: 'TXODDS UK Limited',
-        description: 'Software Engineer II, June 2024 - Present',
+        description: 'Senior Software Engineer | Head of Data Acquisition, July 2026 - November 2026',
+        link: '',
+      },
+      {
+        name: 'TXODDS UK Limited',
+        description: 'Mid Level Software Engineer, June 2024 - July 2026',
         link: '',
       },
       {
@@ -69,12 +74,12 @@ module.exports = {
       {
         name: 'Languages',
         description:
-          'Scala, Java, Python',
+          'Python, Scala, Java',
       },
       {
         name: 'Distributed Systems & Infrastructure',
         description:
-          'gRPC, Kafka, Flink, REST APIs, Concurrent & asynchronous programming, Real-time streaming systems, Data ingestion pipelines, Airflow',
+          'gRPC, Kafka, REST APIs, FastAPI, Concurrent & asynchronous programming, Real-time streaming systems, Data ingestion pipelines',
       },
       {
         name: 'Cloud & DevOps',
@@ -84,12 +89,7 @@ module.exports = {
       {
         name: 'Databases',
         description:
-          'PostgreSQL, AWS Aurora, MySQL, MongoDB, Redis, Snowflake, Elasticsearch',
-      },
-      {
-        name: 'Frameworks & Tools',
-        description:
-          'Spring Boot, Django, Flask, FastAPI, SBT',
+          'PostgreSQL, AWS Aurora, MySQL, MongoDB, Redis',
       },
     ],
   },
